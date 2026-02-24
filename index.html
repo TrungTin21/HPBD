@@ -10,10 +10,8 @@ body {
     padding: 0;
     font-family: Arial, sans-serif;
     text-align: center;
-    color: #222;
-    background-color: white;
-    background-image: url("https://www.transparenttextures.com/patterns/doodle.png");
-    background-repeat: repeat;
+    background: linear-gradient(135deg, #ffd6e7, #ffeef5);
+    overflow: hidden;
 }
 
 .content {
@@ -21,12 +19,26 @@ body {
 }
 
 p {
-    font-size: 28px;
+    font-size: 30px;
     width: 75%;
     margin: auto;
     line-height: 1.8;
     font-style: italic;
     font-weight: 500;
+    color: #333;
+}
+
+/* Tim bay */
+.heart {
+    position: fixed;
+    bottom: -50px;
+    font-size: 20px;
+    animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-110vh); opacity: 0; }
 }
 </style>
 
@@ -37,12 +49,22 @@ p {
 <div class="content">
 
 <p>
+
 Chúc mừng sinh nhật em iuu ❤️ 
     Anh không hứa những điều to lớn chỉ mong mỗi năm trôi qua anh vẫn còn được ở bên em cùng em đón thêm thật nhiều cái sinh nhật nữa, Chúc em luôn mạnh mẽ, luôn vui vẻ, và dù có chuyện gì thì cũng nhớ là có anh ở đây, chúc cho em đừng có quậy nhiều .
     Tuổi mới mong em hạnh phúc theo cách em muốn, sống cuộc đời em thích, và yêu thương bản thân nhiều hơn một chút. Còn anh thì vẫn sẽ thương em trong hiện tại và nhìu hơn trong tương lai sinh nhật vui vẻ nha dợ iuuuuu <3
+
 </p>
 
 </div>
 
+<!-- Tim bay -->
+<div class="heart" style="left:10%; animation-delay:0s;">❤️</div>
+<div class="heart" style="left:30%; animation-delay:2s;">💖</div>
+<div class="heart" style="left:50%; animation-delay:4s;">💕</div>
+<div class="heart" style="left:70%; animation-delay:1s;">💗</div>
+<div class="heart" style="left:90%; animation-delay:3s;">💘</div>
+
 </body>
 </html>
+
